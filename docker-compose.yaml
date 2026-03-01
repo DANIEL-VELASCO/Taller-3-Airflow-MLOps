@@ -104,7 +104,9 @@ services:
   # API de inferencia
   # ==========================
   api:
-    build: ./api
+    build:
+      context: .
+      dockerfile: api/Dockerfile
     container_name: penguins_api
     depends_on:
       - airflow-webserver
